@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | Intermediate Lesson</title>
+    <style>
+        body {
+            margin: 0; padding: 20px; min-height: 100vh;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f);
+            color: white; font-family: 'Segoe UI', sans-serif;
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        .back-home { margin-bottom: 30px; color: #ddd; text-decoration: none; font-size: 0.9rem; }
+
+        .faq-container {
+            width: 100%; max-width: 500px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px; padding: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        details { background: rgba(0,0,0,0.2); margin-bottom: 10px; border-radius: 10px; }
+        summary { padding: 15px; font-weight: bold; cursor: pointer; display: flex; justify-content: space-between; align-items: center; list-style: none; }
+        summary::after { content: '+'; color: #fdbb2d; }
+        .content { padding: 0 15px 15px 15px; font-size: 0.9rem; color: #eee; line-height: 1.6; }
+
+        .footer-cta { margin-top: 30px; text-align: center; }
+        .pay-link { color: #fdbb2d; font-weight: bold; text-decoration: none; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <h1>Common Questions</h1>
+
+    <div class="faq-container">
+        <details>
+            <summary>What is included in the lesson?</summary>
+            <div class="content">You get access to our Creativity Group, live forum lessons, and curated after-class exercises designed for skill mastery.</div>
+        </details>
+
+        <details>
+            <summary>Is there a certificate?</summary>
+            <div class="content">Yes! Students who complete the Intermediate Lesson and the required exercises receive a certificate of participation.</div>
+        </details>
+
+        <details>
+            <summary>How do I pay from outside Nigeria?</summary>
+            <div class="content">While our bank transfer is standard, we can arrange alternative payment methods. Please contact us via the WhatsApp link on the payment page.</div>
+        </details>
+    </div>
+
+    <div class="footer-cta">
+        <p>Ready to get started?</p>
+        <a href="payment.html" class="pay-link">Go to Payment Page →</a>
+    </div>
+
+</body>
+</html>

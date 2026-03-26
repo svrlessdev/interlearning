@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate Lesson | Master Your Craft</title>
+    <style>
+        :root {
+            --primary: #b21f1f;
+            --accent: #fdbb2d;
+            --glass: rgba(255, 255, 255, 0.1);
+            --text-main: #ffffff;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            background-attachment: fixed;
+            color: var(--text-main);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* --- Header & Navigation --- */
+        nav {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .status-bar {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(5px);
+        }
+
+        .pulse {
+            width: 8px; height: 8px;
+            background: #00ff88;
+            border-radius: 50%;
+            animation: pulse-animation 2s infinite;
+        }
+
+        @keyframes pulse-animation {
+            0% { box-shadow: 0 0 0 0px rgba(0, 255, 136, 0.7); }
+            100% { box-shadow: 0 0 0 10px rgba(0, 255, 136, 0); }
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-left: 15px;
+            border-bottom: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { border-bottom: 2px solid var(--accent); }
+
+        /* --- Hero Section --- */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin: 0 0 20px 0;
+            line-height: 1.1;
+            background: linear-gradient(to right, #fff, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .cta-main {
+            background: white;
+            color: var(--primary);
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: inline-block;
+        }
+
+        .cta-main:hover { transform: scale(1.05); }
+
+        /* --- Feature Cards --- */
+        .section-title { margin-top: 60px; font-size: 1.5rem; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            width: 90%;
+            max-width: 800px;
+            margin: 30px 0;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 20px;
+            text-align: left;
+        }
+
+        .feature-item b { color: var(--accent); display: block; margin-bottom: 10px; font-size: 1.2rem; }
+
+        /* --- Testimonial Slider --- */
+        .testimonial-slider {
+            width: 100%;
+            overflow-x: auto;
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            scrollbar-width: none;
+        }
+        .testimonial-slider::-webkit-scrollbar { display: none; }
+
+        .t-card {
+            min-width: 280px;
+            background: rgba(0,0,0,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            font-style: italic;
+            border-left: 4px solid var(--accent);
+        }
+
+        /* --- Footer --- */
+        footer {
+            margin-top: 80px;
+            padding: 40px 20px;
+            text-align: center;
+            width: 100%;
+            background: rgba(0,0,0,0.2);
+        }
+
+        .footer-links { margin-bottom: 20px; }
+        .footer-links a { color: #ddd; text-decoration: none; margin: 0 10px; font-size: 0.9rem; }
+
+        @media (min-width: 768px) {
+            .features-grid { grid-template-columns: 1fr 1fr; }
+            h1 { font-size: 4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="status-bar">
+            <div class="pulse"></div> 142 Active Members
+        </div>
+        <div class="nav-links">
+            <a href="faq.html">FAQ</a>
+            <a href="payment.html">Pricing</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Unlock Your Creative Potential</h1>
+        <p>Expert-led <span style="color:var(--accent)">Intermediate Lessons</span> designed to bridge the gap between learning and mastery.</p>
+        <a href="payment.html" class="cta-main">Start Your Journey Today</a>
+    </section>
+
+    <h2 class="section-title">What You Get</h2>
+    <div class="features-grid">
+        <div class="feature-item">
+            <b>Creativity Groups</b>
+            Work alongside like-minded peers in a collaborative environment that sparks new ideas.
+        </div>
+        <div class="feature-item">
+            <b>Forum Class Lessons</b>
+            Deep-dive sessions where complex topics are broken down into easy-to-understand steps.
+        </div>
+        <div class="feature-item">
+            <b>After-Class Exercises</b>
+            Practical tasks that ensure you don't just "watch"—you actually "build" and "do."
+        </div>
+        <div class="feature-item">
+            <b>Lifetime Community</b>
+            Access a vibrant network of students and tutors even after you complete the lessons.
+        </div>
+    </div>
+
+    <h2 class="section-title">Student Success</h2>
+    <div class="testimonial-slider">
+        <div class="t-card">"The after-class exercises are a game changer. I learned more in a week than I did in months of YouTube videos."<br><b>- Musa A.</b></div>
+        <div class="t-card">"I finally feel like I belong to a community that cares about my growth. The forum lessons are brilliant."<br><b>- Chinelo O.</b></div>
+        <div class="t-card">"Smartest investment for any student looking to level up their creative skills quickly!"<br><b>- David E.</b></div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="faq.html">Frequently Asked Questions</a>
+            <a href="payment.html">Join Premium</a>
+        </div>
+        <p style="font-size: 0.8rem; opacity: 0.6;">© 2026 Intermediate Lesson (I.L). All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
